@@ -1,0 +1,14 @@
+langchain
+langchain-core
+langchain-community
+langchain-openai
+langchain-huggingface
+langchain-groq
+langchain-google-genai
+langchain-pinecone
+openai
+groq
+google-genai
+huggingface
+pinecone
+rank_bm25

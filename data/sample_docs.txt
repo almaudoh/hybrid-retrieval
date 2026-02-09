@@ -1,0 +1,1 @@
+Device XYZ-001 failed last week due to power surge in the East wing. The device was located at Building A, Floor 3. It has been replaced. Device ABC-002 is performing well in the West wing.

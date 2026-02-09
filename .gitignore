@@ -1,0 +1,7 @@
+node_modules/
+pnpm-lock.yaml
+dist/
+venv/
+.venv/
+__pycache__/
+.env
